@@ -38,6 +38,8 @@ make -j8
 cd /path/to/nuclei_linux_sdk
 git fetch
 git switch dev_nuclei_5.18 # make sure the workspace is clean before switch branch
+# make sure submodule is update
+git submodule update
 /// before run in qemu. please change TIMERCLK_FREQ from 32768 to 1000000 in conf/demosoc/nuclei_rv64imafdc.dts
 make CORE=ux900fd SOC=demosoc ARCH_EXT=v freeloader bootimages
 // do copy the opencv binaries from opencv build folder
